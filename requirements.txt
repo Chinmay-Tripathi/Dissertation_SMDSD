@@ -1,0 +1,18 @@
+torch>=2.0.0
+transformers>=4.30.0
+scikit-learn>=1.3.0
+pandas>=2.0.0
+numpy>=1.24.0
+lightgbm>=4.0.0
+optuna>=3.0.0
+nltk>=3.8.0
+emoji>=2.0.0
+wordfreq>=3.0.0
+tqdm>=4.65.0
+seaborn>=0.12.0
+matplotlib>=3.7.0
+requests>=2.31.0
+
+# Optional GPU acceleration packages
+# cuml>=23.0.0  # Uncomment if using GPU-accelerated ML
+# cupy>=12.0.0  # Uncomment if using GPU
